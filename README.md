@@ -1,2 +1,2 @@
 # spam-and-fraud-detection-system
-spam and fraud detection system
+The rapid growth of digital scam networks—outpacing traditional detection methods—requires an intelligent system capable of identifying fraudulent patterns in real-time. This problem statement focuses on creating a model that can identify malicious behavior and anomalies in user data, providing proactive protection against evolving scams while minimizing user friction."
